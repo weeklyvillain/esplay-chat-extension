@@ -1,0 +1,23 @@
+{
+  "name": "Esplay Chat+",
+  "description": "Adds chat functionality to Esplay.",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_icon": "logo.png"
+  },
+  "content_scripts": [
+    {
+      "js": ["scripts/plugin.js"],
+      "matches": [
+        "https://esplay.com/*"
+      ]
+    }
+  ],
+  "web_accessible_resources": [{
+    "matches": [
+        "https://esplay.com/*"
+    ],
+    "resources": ["images/*"]
+  }]
+}
